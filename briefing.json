@@ -5,56 +5,56 @@
     {
       "category": "world",
       "headline": "US announces strikes in Cuba",
-      "summary": "Donald Trump says US forces struck military facilities in Havana. Washington cites national security; independent verification of its claims remains incomplete.",
+      "summary": "The US president announced military strikes in Cuba, an escalation after months of pressure on Havana and decades of economic sanctions. Trump says the operation addressed a security threat; Cuban President Miguel Díaz-Canel rejects that justification and condemns the attack as unlawful. Several governments have criticised the action, while the full consequences remain uncertain.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+      "url": "https://www.streetinsider.com/Reuters/US%2Blaunches%2Blong-threatened%2Battack%2Bon%2BCuban%2Bmilitary%2Btargets/27515030.html"
     },
     {
       "category": "uk",
       "headline": "TUC warns over living standards",
-      "summary": "Union research puts average annual real pay just £844 above its pre-2008 crisis level. The TUC is urging greater support with living costs.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+      "summary": "The TUC estimates that average annual earnings, adjusted for inflation, are only £844 above 2007 levels. Had pre-crisis wage growth continued, its calculation suggests workers would earn around £18,400 more annually. Polling commissioned by the union body found 70% plan to reduce winter energy use. It wants stronger employment rights and additional measures to reduce household energy costs.",
+      "source": "TUC",
+      "url": "https://www.tuc.org.uk/news/lost-decades-financial-crash-have-left-workers-ps18400-worse-tuc-warns"
     },
     {
       "category": "economics",
       "headline": "Global shares weaken on chip trade fears",
-      "summary": "Asia-Pacific shares fell 0.7% in Monday trading as tighter US chip export rules unsettled investors. The yen also reached a five-month low.",
+      "summary": "Global equities weakened on Monday as uncertainty over US restrictions on advanced chip exports to China hit technology sentiment. Reuters reported Nasdaq 100 futures down 1.1% and the yen at its weakest in five months. The dollar strengthened as investors became more cautious following the Cuba news. Markets are also awaiting Wednesday's Federal Reserve minutes for clues about interest rates in 2027.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+      "url": "https://au.investing.com/news/economy-news/stocks-falter-on-chip-worries-yen-hits-fivemonth-low-4853902"
     },
     {
       "category": "crypto",
-      "headline": "Bitcoin falls back below $50,000",
-      "summary": "Bitcoin dropped over 2% to about $48,600 in Monday's market update, reversing part of its Christmas recovery.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+      "headline": "Bitcoin slips towards $48,000",
+      "summary": "Bitcoin's Christmas rebound faded as it fell to about $48,335 by 11:27 GMT on Monday, down 3.4% according to Investing.com data reported by the Economic Times. Ethereum and other major cryptocurrencies also weakened. Worries over US-China technology restrictions were already weighing on risk assets before the Cuba announcement. Demand from US spot Bitcoin funds has provided some support, but not reversed the month's outflows.",
+      "source": "Economic Times",
+      "url": "https://m.economictimes.com/world/business/bitcoin-price-today-slips-near-48000-amid-trumps-cuba-strike-and-us-china-tensions-why-is-crypto-market-down-today-and-could-btc-usd-crash-below-40000-next/articleshow/137109708.cms"
     },
     {
       "category": "ai",
       "headline": "China reviews draft AI law",
-      "summary": "China's legislature received a proposed AI law for its first review today, with risk-based regulation and legal obligations for safety. It is not yet law.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+      "summary": "China's top legislature began its first reading of a proposed national AI law on Monday. The 81-article draft would establish a national framework for coordinating AI development and regulate systems according to their category and risk. It also proposes principles for safety and ethics, plus specific oversight of key technologies. This marks a move towards broader AI legislation, but the proposal is not yet law.",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
     },
     {
       "category": "tech",
       "headline": "SK hynix starts next-generation AI memory production",
-      "summary": "SK hynix announced early HBM4E mass production on Sunday. Its 32GB eight-layer memory is designed for future AI accelerators.",
+      "summary": "SK hynix announced on 27 December that production has begun for its 32GB HBM4E memory, made by stacking eight DRAM chips. The company claims speeds above 16 gigabits per second per pin and more than 20% improved energy efficiency compared with HBM4. Production-grade samples are intended for customer qualification ahead of future AI accelerator launches. Those performance claims come from the manufacturer.",
       "source": "SK hynix",
       "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
     },
     {
       "category": "space",
       "headline": "Rocket Lab ends 2026 with launch record",
-      "summary": "Rocket Lab completed its 26th Electron mission of 2026, setting an annual record and reporting success across every launch this year.",
+      "summary": "Rocket Lab has completed its 26th Electron mission of 2026, its fifth consecutive year of setting a new annual launch record. The final flight placed an Earth-observation satellite into orbit for an undisclosed returning customer. The company reports every mission this year succeeded and enters 2027 with more than 100 launches in its backlog. Its next major milestone is the planned first flight of Neutron.",
       "source": "Rocket Lab",
       "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
     },
     {
       "category": "f1",
       "headline": "Alpine prepares Gucci-branded 2027 launch",
-      "summary": "In an off-season update on 23 December, Alpine confirmed its new livery will be revealed in Milan on 17 February, ahead of the all-team F1 launch event.",
+      "summary": "Alpine confirmed on 23 December that its 2027 A527 livery will be revealed in Milan on 17 February, the day before an F1 event featuring every team. Gucci becomes the title sponsor, replacing the familiar blue-and-pink appearance with a new colour scheme. Pierre Gasly and Franco Colapinto remain the drivers after Alpine finished sixth in the 2026 constructors' standings. Ferrari also plans a launch on 17 February.",
       "source": "Formula 1",
       "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB"
     }
