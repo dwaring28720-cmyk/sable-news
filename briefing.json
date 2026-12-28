@@ -1,27 +1,62 @@
 {
   "publication_date": "2026-12-28",
-  "sample": true,
+  "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "Sample lead story",
-      "summary": "Fictional example for the SABLE NEWS briefing layout. Replace with a verified news summary.",
-      "source": "Example newsroom",
-      "url": "https://example.com/sample/world"
+      "headline": "US announces strikes in Cuba",
+      "summary": "Donald Trump says US forces struck military facilities in Havana. Washington cites national security; independent verification of its claims remains incomplete.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
     },
     {
       "category": "uk",
-      "headline": "Sample UK briefing",
-      "summary": "Fictional example of a UK news summary.",
-      "source": "Example newsroom",
-      "url": "https://example.com/sample/uk"
+      "headline": "TUC warns over living standards",
+      "summary": "Union research puts average annual real pay just £844 above its pre-2008 crisis level. The TUC is urging greater support with living costs.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+    },
+    {
+      "category": "economics",
+      "headline": "Global shares weaken on chip trade fears",
+      "summary": "Asia-Pacific shares fell 0.7% in Monday trading as tighter US chip export rules unsettled investors. The yen also reached a five-month low.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin falls back below $50,000",
+      "summary": "Bitcoin dropped over 2% to about $48,600 in Monday's market update, reversing part of its Christmas recovery.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+    },
+    {
+      "category": "ai",
+      "headline": "China reviews draft AI law",
+      "summary": "China's legislature received a proposed AI law for its first review today, with risk-based regulation and legal obligations for safety. It is not yet law.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+    },
+    {
+      "category": "tech",
+      "headline": "SK hynix starts next-generation AI memory production",
+      "summary": "SK hynix announced early HBM4E mass production on Sunday. Its 32GB eight-layer memory is designed for future AI accelerators.",
+      "source": "SK hynix",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+      "category": "space",
+      "headline": "Rocket Lab ends 2026 with launch record",
+      "summary": "Rocket Lab completed its 26th Electron mission of 2026, setting an annual record and reporting success across every launch this year.",
+      "source": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
     },
     {
       "category": "f1",
-      "headline": "Sample Formula 1 briefing",
-      "summary": "Fictional example of a Formula 1 summary.",
-      "source": "Example newsroom",
-      "url": "https://example.com/sample/f1"
+      "headline": "Alpine prepares Gucci-branded 2027 launch",
+      "summary": "In an off-season update on 23 December, Alpine confirmed its new livery will be revealed in Milan on 17 February, ahead of the all-team F1 launch event.",
+      "source": "Formula 1",
+      "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB"
     }
   ]
 }
