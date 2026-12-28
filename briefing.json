@@ -1,0 +1,27 @@
+{
+  "publication_date": "2026-12-28",
+  "sample": true,
+  "stories": [
+    {
+      "category": "world",
+      "headline": "Sample lead story",
+      "summary": "Fictional example for the SABLE NEWS briefing layout. Replace with a verified news summary.",
+      "source": "Example newsroom",
+      "url": "https://example.com/sample/world"
+    },
+    {
+      "category": "uk",
+      "headline": "Sample UK briefing",
+      "summary": "Fictional example of a UK news summary.",
+      "source": "Example newsroom",
+      "url": "https://example.com/sample/uk"
+    },
+    {
+      "category": "f1",
+      "headline": "Sample Formula 1 briefing",
+      "summary": "Fictional example of a Formula 1 summary.",
+      "source": "Example newsroom",
+      "url": "https://example.com/sample/f1"
+    }
+  ]
+}
