@@ -1,62 +1,62 @@
 {
-  "publication_date": "2026-12-28",
+  "publication_date": "2026-12-29",
   "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "US announces strikes in Cuba",
-      "summary": "The US president announced military strikes in Cuba, an escalation after months of pressure on Havana and decades of economic sanctions. Trump says the operation addressed a security threat; Cuban President Miguel Díaz-Canel rejects that justification and condemns the attack as unlawful. Several governments have criticised the action, while the full consequences remain uncertain.",
+      "headline": "Cuba seeks emergency UN talks",
+      "summary": "Cuba has requested emergency sessions of the UN Security Council and General Assembly following the US strikes. Its UN representative denies that Havana planned to attack the United States. UN Secretary-General António Guterres condemned the US action as contrary to international law. Diplomats told Reuters a Security Council meeting could take place on Tuesday, but it had not yet been confirmed.",
       "source": "Reuters",
-      "url": "https://www.streetinsider.com/Reuters/US%2Blaunches%2Blong-threatened%2Battack%2Bon%2BCuban%2Bmilitary%2Btargets/27515030.html"
+      "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
     },
     {
       "category": "uk",
-      "headline": "TUC warns over living standards",
-      "summary": "The TUC estimates that average annual earnings, adjusted for inflation, are only £844 above 2007 levels. Had pre-crisis wage growth continued, its calculation suggests workers would earn around £18,400 more annually. Polling commissioned by the union body found 70% plan to reduce winter energy use. It wants stronger employment rights and additional measures to reduce household energy costs.",
-      "source": "TUC",
-      "url": "https://www.tuc.org.uk/news/lost-decades-financial-crash-have-left-workers-ps18400-worse-tuc-warns"
+      "headline": "Colder weather expected for New Year",
+      "summary": "The Met Office's Tuesday morning forecast points to a change from the recent mild spell, with rain moving across the country and temperatures falling. Colder air is expected to bring showers, frost and ice, with snow possible over northern uplands. Forecasters also highlight the potential for strong winds and disruptive weather on Friday, although the precise areas affected remain uncertain.",
+      "source": "Met Office",
+      "url": "https://weather.metoffice.gov.uk/forecast/uk"
     },
     {
       "category": "economics",
-      "headline": "Global shares weaken on chip trade fears",
-      "summary": "Global equities weakened on Monday as uncertainty over US restrictions on advanced chip exports to China hit technology sentiment. Reuters reported Nasdaq 100 futures down 1.1% and the yen at its weakest in five months. The dollar strengthened as investors became more cautious following the Cuba news. Markets are also awaiting Wednesday's Federal Reserve minutes for clues about interest rates in 2027.",
+      "headline": "Asian shares recover as oil firms",
+      "summary": "Asian markets recovered some ground on Tuesday as investors hoped tensions between Washington and Havana would not escalate. Reuters reported gold around $3,609 an ounce and Brent crude futures around $91.27 a barrel in early trading. Technology shares remain sensitive to tighter US chip export restrictions, while investors await the Federal Reserve's December meeting minutes for clues about further rate rises.",
       "source": "Reuters",
-      "url": "https://au.investing.com/news/economy-news/stocks-falter-on-chip-worries-yen-hits-fivemonth-low-4853902"
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
     },
     {
       "category": "crypto",
-      "headline": "Bitcoin slips towards $48,000",
-      "summary": "Bitcoin's Christmas rebound faded as it fell to about $48,335 by 11:27 GMT on Monday, down 3.4% according to Investing.com data reported by the Economic Times. Ethereum and other major cryptocurrencies also weakened. Worries over US-China technology restrictions were already weighing on risk assets before the Cuba announcement. Demand from US spot Bitcoin funds has provided some support, but not reversed the month's outflows.",
-      "source": "Economic Times",
-      "url": "https://m.economictimes.com/world/business/bitcoin-price-today-slips-near-48000-amid-trumps-cuba-strike-and-us-china-tensions-why-is-crypto-market-down-today-and-could-btc-usd-crash-below-40000-next/articleshow/137109708.cms"
+      "headline": "Coinbase theft estimated at $86m",
+      "summary": "CoinDesk reported on Monday that the Christmas Day theft from Coinbase may have cost the company around $86 million, based on blockchain analysis. Coinbase says it has repaired the flaw and that customer assets were unaffected. The company has not confirmed the total loss. It is seeking to identify those responsible and recover the stolen corporate funds.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
     },
     {
       "category": "ai",
-      "headline": "China reviews draft AI law",
-      "summary": "China's top legislature began its first reading of a proposed national AI law on Monday. The 81-article draft would establish a national framework for coordinating AI development and regulate systems according to their category and risk. It also proposes principles for safety and ethics, plus specific oversight of key technologies. This marks a move towards broader AI legislation, but the proposal is not yet law.",
-      "source": "Xinhua",
-      "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
+      "headline": "Singapore charges AI cloud supplier",
+      "summary": "Singapore police announced two charges against Megaspeed on 28 December concerning an alleged conspiracy to transfer 576 servers containing Nvidia chips, together valued at about US$161.84 million. The wider investigation involves suspected fraud in purchasing and transferring computing equipment. Seven companies and five individuals have been charged; the allegations have yet to be determined in court.",
+      "source": "Singapore Police Force",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
     },
     {
       "category": "tech",
-      "headline": "SK hynix starts next-generation AI memory production",
-      "summary": "SK hynix announced on 27 December that production has begun for its 32GB HBM4E memory, made by stacking eight DRAM chips. The company claims speeds above 16 gigabits per second per pin and more than 20% improved energy efficiency compared with HBM4. Production-grade samples are intended for customer qualification ahead of future AI accelerator launches. Those performance claims come from the manufacturer.",
-      "source": "SK hynix",
-      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      "headline": "US removes Chinese memory maker from list",
+      "summary": "The Pentagon has decided to remove ChangXin Memory Technologies, a major Chinese DRAM producer, from its list of Chinese military companies, following an August court ruling. The notice is dated 23 December and due to appear in the Federal Register on 29 December. The decision does not prevent a future listing on additional grounds and does not, by itself, remove unrelated US technology export controls.",
+      "source": "US Federal Register",
+      "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
     },
     {
       "category": "space",
-      "headline": "Rocket Lab ends 2026 with launch record",
-      "summary": "Rocket Lab has completed its 26th Electron mission of 2026, its fifth consecutive year of setting a new annual launch record. The final flight placed an Earth-observation satellite into orbit for an undisclosed returning customer. The company reports every mission this year succeeded and enters 2027 with more than 100 launches in its backlog. Its next major milestone is the planned first flight of Neutron.",
-      "source": "Rocket Lab",
-      "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+      "headline": "Six new radar satellites reach orbit",
+      "summary": "Europe's Vega-C launched six Nimbus radar-imaging spacecraft for Italy's IRIDE Earth observation programme on Monday, bringing the constellation to 45 satellites in orbit. The European Space Agency says the new satellites will complement existing imagery with high-resolution radar data. The wider programme supports environmental monitoring, public services and research across Italy.",
+      "source": "European Space Agency",
+      "url": "https://www.esa.int/sl/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
     },
     {
       "category": "f1",
-      "headline": "Alpine prepares Gucci-branded 2027 launch",
-      "summary": "Alpine confirmed on 23 December that its 2027 A527 livery will be revealed in Milan on 17 February, the day before an F1 event featuring every team. Gucci becomes the title sponsor, replacing the familiar blue-and-pink appearance with a new colour scheme. Pierre Gasly and Franco Colapinto remain the drivers after Alpine finished sixth in the 2026 constructors' standings. Ferrari also plans a launch on 17 February.",
-      "source": "Formula 1",
-      "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB"
+      "headline": "2027 F1 entry list confirms drivers",
+      "summary": "Off-season update: the FIA entry list dated 18 December, highlighted in reports on 27 December, confirms 22 drivers across 11 teams for 2027. Kimi Antonelli retains number 12, Lando Norris returns to number 4 and Max Verstappen is entered with number 3. Rafael Câmara joins Oliver Bearman at Haas with number 50. No driver is listed using number 1 for the forthcoming season.",
+      "source": "FIA",
+      "url": "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
     }
   ]
 }
