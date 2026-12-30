@@ -1,62 +1,62 @@
 {
-  "publication_date": "2026-12-29",
+  "publication_date": "2026-12-30",
   "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "Cuba seeks emergency UN talks",
-      "summary": "Cuba has requested emergency sessions of the UN Security Council and General Assembly following the US strikes. Its UN representative denies that Havana planned to attack the United States. UN Secretary-General António Guterres condemned the US action as contrary to international law. Diplomats told Reuters a Security Council meeting could take place on Tuesday, but it had not yet been confirmed.",
+      "headline": "UK and France oppose US action in Cuba",
+      "summary": "At Tuesday’s emergency UN Security Council meeting, Britain and France broke with the United States over its military action against Cuba. Britain said it had not been shown evidence establishing legal justification, while France described the action as unlawful. Washington defended its decision and UN Secretary-General António Guterres urged restraint and renewed diplomacy.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
     },
     {
       "category": "uk",
-      "headline": "Colder weather expected for New Year",
-      "summary": "The Met Office's Tuesday morning forecast points to a change from the recent mild spell, with rain moving across the country and temperatures falling. Colder air is expected to bring showers, frost and ice, with snow possible over northern uplands. Forecasters also highlight the potential for strong winds and disruptive weather on Friday, although the precise areas affected remain uncertain.",
-      "source": "Met Office",
-      "url": "https://weather.metoffice.gov.uk/forecast/uk"
+      "headline": "Poundstretcher jobs at risk",
+      "summary": "Discount retailer Poundstretcher filed notice of its intention to appoint administrators on Tuesday, placing approximately 3,000 jobs at risk. Its board says it is pursuing a sale while seeking to safeguard shops and employment. The notice gives the business temporary protection from creditors as British retailers contend with higher running costs and subdued consumer spending.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-retailer-poundstretcher-brink-administration-2026-12-29/"
     },
     {
       "category": "economics",
-      "headline": "Asian shares recover as oil firms",
-      "summary": "Asian markets recovered some ground on Tuesday as investors hoped tensions between Washington and Havana would not escalate. Reuters reported gold around $3,609 an ounce and Brent crude futures around $91.27 a barrel in early trading. Technology shares remain sensitive to tighter US chip export restrictions, while investors await the Federal Reserve's December meeting minutes for clues about further rate rises.",
+      "headline": "Dollar holds firm ahead of Fed minutes",
+      "summary": "Asian equities made modest gains on Wednesday, although concerns about cyber incidents restrained technology shares. The dollar traded near its strongest level in 22 months ahead of the publication of Federal Reserve meeting minutes. Early trading saw Brent crude around $88.50 and gold around $3,565 per ounce, with investors assessing the outlook for inflation and interest rates.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
     },
     {
       "category": "crypto",
-      "headline": "Coinbase theft estimated at $86m",
-      "summary": "CoinDesk reported on Monday that the Christmas Day theft from Coinbase may have cost the company around $86 million, based on blockchain analysis. Coinbase says it has repaired the flaw and that customer assets were unaffected. The company has not confirmed the total loss. It is seeking to identify those responsible and recover the stolen corporate funds.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
+      "headline": "21Shares to close three US crypto ETFs",
+      "summary": "21Shares announced on 29 December that it will wind down its US Ethereum staking, Solana staking and Dogecoin exchange-traded funds following a review of its products. Trading is expected to end on 28 January, with remaining investors receiving cash based on the funds’ net asset values at liquidation on 4 February. The closures concern these funds, not the underlying cryptocurrency networks.",
+      "source": "21Shares (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm"
     },
     {
       "category": "ai",
-      "headline": "Singapore charges AI cloud supplier",
-      "summary": "Singapore police announced two charges against Megaspeed on 28 December concerning an alleged conspiracy to transfer 576 servers containing Nvidia chips, together valued at about US$161.84 million. The wider investigation involves suspected fraud in purchasing and transferring computing equipment. Seven companies and five individuals have been charged; the allegations have yet to be determined in court.",
-      "source": "Singapore Police Force",
-      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+      "headline": "MiniCPM-o 5.5 made available to download",
+      "summary": "China’s OpenBMB released the weights and deployment guides for MiniCPM-o 5.5 on 29 December, following its earlier API launch. The 35-billion-parameter model activates around three billion parameters per token and combines live audio, vision, speech and tool use. Quantised downloads are available, opening up opportunities for local assistants, although independent performance testing is still needed.",
+      "source": "OpenBMB",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
     },
     {
       "category": "tech",
-      "headline": "US removes Chinese memory maker from list",
-      "summary": "The Pentagon has decided to remove ChangXin Memory Technologies, a major Chinese DRAM producer, from its list of Chinese military companies, following an August court ruling. The notice is dated 23 December and due to appear in the Federal Register on 29 December. The decision does not prevent a future listing on additional grounds and does not, by itself, remove unrelated US technology export controls.",
-      "source": "US Federal Register",
-      "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+      "headline": "Google confirms Gemini code theft",
+      "summary": "Alphabet disclosed on Tuesday that an intruder had obtained copies of code associated with two Gemini 4 models from a testing environment over Christmas. Google says it has blocked access and found no indication of compromised customer information, interference with the models or access to unreleased systems. The extent of the code theft remains unclear and law enforcement is investigating.",
+      "source": "Alphabet (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
     },
     {
       "category": "space",
-      "headline": "Six new radar satellites reach orbit",
-      "summary": "Europe's Vega-C launched six Nimbus radar-imaging spacecraft for Italy's IRIDE Earth observation programme on Monday, bringing the constellation to 45 satellites in orbit. The European Space Agency says the new satellites will complement existing imagery with high-resolution radar data. The wider programme supports environmental monitoring, public services and research across Italy.",
-      "source": "European Space Agency",
-      "url": "https://www.esa.int/sl/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+      "headline": "Artemis III prepares for fuel test",
+      "summary": "NASA confirmed that the partially assembled Artemis III launch vehicle reached its Florida launch pad on 28 December. Engineers will now rehearse fuelling procedures and check redesigned hydrogen connections after previous missions encountered leaks. Artemis III is planned as a crewed Earth-orbit demonstration of spacecraft docking technology needed for subsequent lunar missions.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
     },
     {
       "category": "f1",
-      "headline": "2027 F1 entry list confirms drivers",
-      "summary": "Off-season update: the FIA entry list dated 18 December, highlighted in reports on 27 December, confirms 22 drivers across 11 teams for 2027. Kimi Antonelli retains number 12, Lando Norris returns to number 4 and Max Verstappen is entered with number 3. Rafael Câmara joins Oliver Bearman at Haas with number 50. No driver is listed using number 1 for the forthcoming season.",
-      "source": "FIA",
-      "url": "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
+      "headline": "Team bosses name Verstappen best of 2026",
+      "summary": "Off-season news: Formula 1’s annual team principal poll, published on 29 December, placed Max Verstappen first despite his finishing second to Kimi Antonelli in the championship. Antonelli ranked second in the vote, followed by Lando Norris, Lewis Hamilton and Liam Lawson. Verstappen recorded ten podium finishes in the latter half of the season, including five victories.",
+      "source": "Formula 1",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h"
     }
   ]
 }
