@@ -1,62 +1,62 @@
 {
-  "publication_date": "2026-12-30",
+  "publication_date": "2026-12-31",
   "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "UK and France oppose US action in Cuba",
-      "summary": "At Tuesday’s emergency UN Security Council meeting, Britain and France broke with the United States over its military action against Cuba. Britain said it had not been shown evidence establishing legal justification, while France described the action as unlawful. Washington defended its decision and UN Secretary-General António Guterres urged restraint and renewed diplomacy.",
+      "headline": "New Year truce begins in Ukraine",
+      "summary": "A second two-day holiday ceasefire between Russia and Ukraine began after Wednesday’s exchange of 350 prisoners from each side and attacks that disrupted power supplies in Kyiv. The Kremlin says US-coordinated peace talks could resume in Abu Dhabi in January. The temporary pause offers humanitarian relief but is not a lasting settlement.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
+      "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
     },
     {
       "category": "uk",
-      "headline": "Poundstretcher jobs at risk",
-      "summary": "Discount retailer Poundstretcher filed notice of its intention to appoint administrators on Tuesday, placing approximately 3,000 jobs at risk. Its board says it is pursuing a sale while seeking to safeguard shops and employment. The notice gives the business temporary protection from creditors as British retailers contend with higher running costs and subdued consumer spending.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/uk/uk-retailer-poundstretcher-brink-administration-2026-12-29/"
+      "headline": "Nick Park knighted in New Year honours",
+      "summary": "The 2027 New Year honours, announced on Wednesday, recognise 1,171 people from across the United Kingdom. Wallace and Gromit creator Nick Park receives a knighthood for contributions to animation, culture and charity. Artist Nnena Kalu and public international law expert Dapo Akande are also recognised, alongside community volunteers and campaigners.",
+      "source": "Cabinet Office",
+      "url": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
     },
     {
       "category": "economics",
-      "headline": "Dollar holds firm ahead of Fed minutes",
-      "summary": "Asian equities made modest gains on Wednesday, although concerns about cyber incidents restrained technology shares. The dollar traded near its strongest level in 22 months ahead of the publication of Federal Reserve meeting minutes. Early trading saw Brent crude around $88.50 and gold around $3,565 per ounce, with investors assessing the outlook for inflation and interest rates.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+      "headline": "Fed minutes point to tighter policy",
+      "summary": "Minutes from the Federal Reserve’s December meeting, released on Wednesday, show continuing concern about persistent inflation and expectations of resilient economic growth. The central bank raised its target range to 4–4.25% at that meeting. Further rate increases remain possible in 2027, with January’s decision dependent on incoming economic data.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
     },
     {
       "category": "crypto",
-      "headline": "21Shares to close three US crypto ETFs",
-      "summary": "21Shares announced on 29 December that it will wind down its US Ethereum staking, Solana staking and Dogecoin exchange-traded funds following a review of its products. Trading is expected to end on 28 January, with remaining investors receiving cash based on the funds’ net asset values at liquidation on 4 February. The closures concern these funds, not the underlying cryptocurrency networks.",
-      "source": "21Shares (SEC filing)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm"
+      "headline": "Cambodia investigates $1.2bn crypto fraud",
+      "summary": "Cambodia’s Phnom Penh municipal court says a North Korean national has been detained on fraud and money-laundering charges involving cryptocurrency transactions worth more than $1.2 billion. The court also alleges use of forged documents. The number of victims and any connection to the North Korean government remain unclear; the charges have not been proven.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/"
     },
     {
       "category": "ai",
-      "headline": "MiniCPM-o 5.5 made available to download",
-      "summary": "China’s OpenBMB released the weights and deployment guides for MiniCPM-o 5.5 on 29 December, following its earlier API launch. The 35-billion-parameter model activates around three billion parameters per token and combines live audio, vision, speech and tool use. Quantised downloads are available, opening up opportunities for local assistants, although independent performance testing is still needed.",
-      "source": "OpenBMB",
-      "url": "https://github.com/OpenBMB/MiniCPM-o"
+      "headline": "Anthropic confirms it blocked cyberattacks",
+      "summary": "Anthropic detected and prevented attempted intrusions around the period when Google disclosed theft of AI model code, Reuters reported on Wednesday. Chief executive Dario Amodei subsequently confirmed the company's systems avoided compromise and urged the industry to invest substantially more in security, even if doing so delays development of new models.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
     },
     {
       "category": "tech",
-      "headline": "Google confirms Gemini code theft",
-      "summary": "Alphabet disclosed on Tuesday that an intruder had obtained copies of code associated with two Gemini 4 models from a testing environment over Christmas. Google says it has blocked access and found no indication of compromised customer information, interference with the models or access to unreleased systems. The extent of the code theft remains unclear and law enforcement is investigating.",
-      "source": "Alphabet (SEC filing)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      "headline": "China faces chip equipment bottleneck",
+      "summary": "Chinese semiconductor manufacturers continue to depend heavily on foreign production machinery and technical support, according to corporate records reviewed by Reuters. New US export restrictions expected to take effect on 1 January would cover some equipment sales and servicing. Restrictions could slow expansion of advanced chip production and AI accelerator supplies.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
     },
     {
       "category": "space",
-      "headline": "Artemis III prepares for fuel test",
-      "summary": "NASA confirmed that the partially assembled Artemis III launch vehicle reached its Florida launch pad on 28 December. Engineers will now rehearse fuelling procedures and check redesigned hydrogen connections after previous missions encountered leaks. Artemis III is planned as a crewed Earth-orbit demonstration of spacecraft docking technology needed for subsequent lunar missions.",
+      "headline": "NASA showcases a year of launches",
+      "summary": "NASA's New Year’s Eve Astronomy Picture of the Day features a composite of 27 rocket launches captured during 2026 by photographer Steven Madow from Orlando, Florida. The individual launch trails were photographed on different dates using an automated, weather-protected setup, illustrating the frequency of satellite deployment from the Space Coast.",
       "source": "NASA",
-      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
     },
     {
       "category": "f1",
-      "headline": "Team bosses name Verstappen best of 2026",
-      "summary": "Off-season news: Formula 1’s annual team principal poll, published on 29 December, placed Max Verstappen first despite his finishing second to Kimi Antonelli in the championship. Antonelli ranked second in the vote, followed by Lando Norris, Lewis Hamilton and Liam Lawson. Verstappen recorded ten podium finishes in the latter half of the season, including five victories.",
-      "source": "Formula 1",
-      "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h"
+      "headline": "Lando Norris awarded MBE",
+      "summary": "Off-season update: Lando Norris, who won his first Formula One drivers’ world championship in 2025, has been appointed MBE in the 2027 New Year honours for services to motorsport and charity. The award was announced on Wednesday and acknowledges his contribution beyond the race track. It is a personal honour rather than a change to the 2026 championship standings.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/uk/wallace-gromit-creator-f1-champion-star-uk-new-year-honours-2026-12-30/"
     }
   ]
 }
