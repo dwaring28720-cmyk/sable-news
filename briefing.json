@@ -1,62 +1,62 @@
 {
-  "publication_date": "2026-12-31",
+  "publication_date": "2027-01-01",
   "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "New Year truce begins in Ukraine",
-      "summary": "A second two-day holiday ceasefire between Russia and Ukraine began after Wednesday’s exchange of 350 prisoners from each side and attacks that disrupted power supplies in Kyiv. The Kremlin says US-coordinated peace talks could resume in Abu Dhabi in January. The temporary pause offers humanitarian relief but is not a lasting settlement.",
+      "headline": "Ukraine reports deadly New Year truce breaches",
+      "summary": "Ukraine’s military says six civilians have died and 15 people have been injured since the latest holiday ceasefire began. Russia and Ukraine accuse each other of breaches, while US monitors report no long-range strikes. A further prisoner exchange is being discussed for 7 January, but a lasting agreement remains elusive.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
     },
     {
       "category": "uk",
-      "headline": "Nick Park knighted in New Year honours",
-      "summary": "The 2027 New Year honours, announced on Wednesday, recognise 1,171 people from across the United Kingdom. Wallace and Gromit creator Nick Park receives a knighthood for contributions to animation, culture and charity. Artist Nnena Kalu and public international law expert Dapo Akande are also recognised, alongside community volunteers and campaigners.",
-      "source": "Cabinet Office",
-      "url": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list"
+      "headline": "Storm Eric brings a chilly New Year",
+      "summary": "The Met Office forecasts an unsettled start to 2027, with Storm Eric bringing rain and strong winds to southern areas while colder northern conditions produce widespread frost. Yellow warnings cover snow, ice and wind in parts of the UK. Travellers should check regional warnings before leaving, particularly where rain may turn wintry.",
+      "source": "Met Office",
+      "url": "https://www.metoffice.gov.uk/syndication/syndicated-articles/msn-news/2026/december/met-office-weather-snow-and-strong-winds-to-mark-the-start-of-2027"
     },
     {
       "category": "economics",
-      "headline": "Fed minutes point to tighter policy",
-      "summary": "Minutes from the Federal Reserve’s December meeting, released on Wednesday, show continuing concern about persistent inflation and expectations of resilient economic growth. The central bank raised its target range to 4–4.25% at that meeting. Further rate increases remain possible in 2027, with January’s decision dependent on incoming economic data.",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      "headline": "Dollar closes its strongest year in a decade",
+      "summary": "The US dollar registered its strongest annual performance in more than a decade on Thursday, Reuters reports. Trading was subdued ahead of the New Year holiday and investors weighed the possibility of further US interest-rate increases. Most major exchanges are closed on Friday, leaving the first full trading sessions of 2027 to set the next direction.",
+      "source": "Reuters",
+      "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html"
     },
     {
       "category": "crypto",
-      "headline": "Cambodia investigates $1.2bn crypto fraud",
-      "summary": "Cambodia’s Phnom Penh municipal court says a North Korean national has been detained on fraud and money-laundering charges involving cryptocurrency transactions worth more than $1.2 billion. The court also alleges use of forged documents. The number of victims and any connection to the North Korean government remain unclear; the charges have not been proven.",
+      "headline": "Bitcoin rebounds but ends a difficult year",
+      "summary": "Bitcoin traded near $50,868 late on Thursday, up around 4% in the session according to Reuters. The rebound follows a difficult 2026 for digital assets, with Bitcoin on course for a roughly 42% yearly decline earlier in the day. Thin holiday markets can amplify price movements, so the first January sessions will be worth watching.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges-2026-12-31/"
+      "url": "https://in.marketscreener.com/news/dollar-heads-for-best-year-since-2015-ce7959d9da89f124"
     },
     {
       "category": "ai",
-      "headline": "Anthropic confirms it blocked cyberattacks",
-      "summary": "Anthropic detected and prevented attempted intrusions around the period when Google disclosed theft of AI model code, Reuters reported on Wednesday. Chief executive Dario Amodei subsequently confirmed the company's systems avoided compromise and urged the industry to invest substantially more in security, even if doing so delays development of new models.",
+      "headline": "FAA agrees potential stake in air-traffic AI",
+      "summary": "The US Federal Aviation Administration confirmed on Thursday that it had reached an agreement allowing a potential investment in Air Space Intelligence, which develops software to assist air-traffic management. Reports put the possible stake at up to 10%. The agency says the arrangement broadens its supplier base; the potential investment is not a completed acquisition.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+      "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
     },
     {
       "category": "tech",
-      "headline": "China faces chip equipment bottleneck",
-      "summary": "Chinese semiconductor manufacturers continue to depend heavily on foreign production machinery and technical support, according to corporate records reviewed by Reuters. New US export restrictions expected to take effect on 1 January would cover some equipment sales and servicing. Restrictions could slow expansion of advanced chip production and AI accelerator supplies.",
+      "headline": "Taiwan reaffirms its semiconductor identity",
+      "summary": "Taiwanese President Lai Ching-te used his New Year address and subsequent remarks to emphasise Taiwan’s separate identity and the decades of collaboration behind its chip industry. Chinese President Xi Jinping had called for peaceful relations and reunification on Thursday. The competing positions keep the world’s advanced semiconductor supply chain in diplomatic focus.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
+      "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
     },
     {
       "category": "space",
-      "headline": "NASA showcases a year of launches",
-      "summary": "NASA's New Year’s Eve Astronomy Picture of the Day features a composite of 27 rocket launches captured during 2026 by photographer Steven Madow from Orlando, Florida. The individual launch trails were photographed on different dates using an automated, weather-protected setup, illustrating the frequency of satellite deployment from the Space Coast.",
+      "headline": "NASA sets out January’s night-sky highlights",
+      "summary": "NASA’s new January skywatching guide highlights Venus near the crescent Moon before dawn, the Quadrantid meteor shower around 3 January and the year's closest full Moon on 22 January. The agency also flags a telescopic comet opportunity later in the month. Clear skies and a dark viewing location will improve the chances of seeing faint objects.",
       "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
     },
     {
       "category": "f1",
-      "headline": "Lando Norris awarded MBE",
-      "summary": "Off-season update: Lando Norris, who won his first Formula One drivers’ world championship in 2025, has been appointed MBE in the 2027 New Year honours for services to motorsport and charity. The award was announced on Wednesday and acknowledges his contribution beyond the race track. It is a personal honour rather than a change to the 2026 championship standings.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/uk/wallace-gromit-creator-f1-champion-star-uk-new-year-honours-2026-12-30/"
+      "headline": "Williams plans fiftieth-anniversary launch",
+      "summary": "Off-season diary: Williams has confirmed its FW50 livery unveiling for 8 February in London, exactly 50 years after the team was founded. Alex Albon, Carlos Sainz and James Vowles are due to appear. The announcement precedes February’s pre-season testing in Bahrain, as Williams looks to improve on ninth place in the 2026 constructors’ championship.",
+      "source": "Formula 1",
+      "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK"
     }
   ]
 }
