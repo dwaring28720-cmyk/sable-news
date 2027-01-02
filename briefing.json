@@ -1,62 +1,62 @@
 {
-  "publication_date": "2027-01-01",
+  "publication_date": "2027-01-02",
   "sample": false,
   "stories": [
     {
       "category": "world",
-      "headline": "Ukraine reports deadly New Year truce breaches",
-      "summary": "Ukraine’s military says six civilians have died and 15 people have been injured since the latest holiday ceasefire began. Russia and Ukraine accuse each other of breaches, while US monitors report no long-range strikes. A further prisoner exchange is being discussed for 7 January, but a lasting agreement remains elusive.",
+      "headline": "US and Israel resume strikes on Iran",
+      "summary": "The United States and Israel have resumed major military operations against Iran after a months-long lull in the ten-month conflict. Tehran has vowed retaliation, and the violence has spread across the region. The renewed hostilities follow stalled negotiations concerning the Strait of Hormuz and Iran’s nuclear programme, increasing uncertainty over international energy supplies and regional stability.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
     },
     {
       "category": "uk",
-      "headline": "Storm Eric brings a chilly New Year",
-      "summary": "The Met Office forecasts an unsettled start to 2027, with Storm Eric bringing rain and strong winds to southern areas while colder northern conditions produce widespread frost. Yellow warnings cover snow, ice and wind in parts of the UK. Travellers should check regional warnings before leaving, particularly where rain may turn wintry.",
-      "source": "Met Office",
-      "url": "https://www.metoffice.gov.uk/syndication/syndicated-articles/msn-news/2026/december/met-office-weather-snow-and-strong-winds-to-mark-the-start-of-2027"
+      "headline": "UK’s smoke-free generation law takes effect",
+      "summary": "Retailers across the UK can no longer sell tobacco, herbal smoking products or cigarette papers to people born from 1 January 2009 onwards. The restriction began on New Year’s Day and remains in place as that generation grows older. Existing eligible adult customers are unaffected by the age-of-sale change; England’s stop-smoking services also receive ringfenced funding.",
+      "source": "Department of Health and Social Care",
+      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
     },
     {
       "category": "economics",
-      "headline": "Dollar closes its strongest year in a decade",
-      "summary": "The US dollar registered its strongest annual performance in more than a decade on Thursday, Reuters reports. Trading was subdued ahead of the New Year holiday and investors weighed the possibility of further US interest-rate increases. Most major exchanges are closed on Friday, leaving the first full trading sessions of 2027 to set the next direction.",
+      "headline": "US increases Canadian vehicle tariffs",
+      "summary": "Washington has raised duties on Canadian passenger cars and key automotive components from 25% to 35%, Reuters reports. For vehicles and parts meeting North American trade-agreement requirements, the updated charge applies only to their non-US content. The move intensifies pressure on an integrated cross-border manufacturing industry, although the new rate falls short of the previously threatened 50%.",
       "source": "Reuters",
-      "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html"
+      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
     },
     {
       "category": "crypto",
-      "headline": "Bitcoin rebounds but ends a difficult year",
-      "summary": "Bitcoin traded near $50,868 late on Thursday, up around 4% in the session according to Reuters. The rebound follows a difficult 2026 for digital assets, with Bitcoin on course for a roughly 42% yearly decline earlier in the day. Thin holiday markets can amplify price movements, so the first January sessions will be worth watching.",
-      "source": "Reuters",
-      "url": "https://in.marketscreener.com/news/dollar-heads-for-best-year-since-2015-ce7959d9da89f124"
+      "headline": "Bitcoin slips as investors respond to Iran conflict",
+      "summary": "Bitcoin fell below $47,000 in Friday evening trading after the US announced renewed military action against Iran. MarketWatch reported the CoinDesk price index near $46,684, more than 4% lower, while a continuously traded crude-oil contract rose towards $85 a barrel. With conventional markets largely shut, digital assets offer an early but volatile indication of investors’ reaction.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67"
     },
     {
       "category": "ai",
-      "headline": "FAA agrees potential stake in air-traffic AI",
-      "summary": "The US Federal Aviation Administration confirmed on Thursday that it had reached an agreement allowing a potential investment in Air Space Intelligence, which develops software to assist air-traffic management. Reports put the possible stake at up to 10%. The agency says the arrangement broadens its supplier base; the potential investment is not a completed acquisition.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+      "headline": "New York’s frontier AI safety law begins",
+      "summary": "New York’s Responsible AI Safety and Education Act came into force on 1 January, introducing safety disclosures and reporting obligations for large developers of advanced models. The state attorney general has established a specialist AI safety and enforcement unit to implement the legislation. The change adds another state-level framework alongside California’s rules while federal oversight remains debated.",
+      "source": "New York Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and"
     },
     {
       "category": "tech",
-      "headline": "Taiwan reaffirms its semiconductor identity",
-      "summary": "Taiwanese President Lai Ching-te used his New Year address and subsequent remarks to emphasise Taiwan’s separate identity and the decades of collaboration behind its chip industry. Chinese President Xi Jinping had called for peaceful relations and reunification on Thursday. The competing positions keep the world’s advanced semiconductor supply chain in diplomatic focus.",
+      "headline": "US tightens advanced chip restrictions on China",
+      "summary": "Sweeping American legislation restricting Chinese access to advanced chip technology became law after President Trump declined either to sign or veto it. Reuters says the measures could affect sales across the semiconductor industry. The change comes shortly after Washington announced a six-month extension of its trade truce with Beijing, raising fresh questions over wider commercial relations.",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
     },
     {
       "category": "space",
-      "headline": "NASA sets out January’s night-sky highlights",
-      "summary": "NASA’s new January skywatching guide highlights Venus near the crescent Moon before dawn, the Quadrantid meteor shower around 3 January and the year's closest full Moon on 22 January. The agency also flags a telescopic comet opportunity later in the month. Clear skies and a dark viewing location will improve the chances of seeing faint objects.",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      "headline": "NASA looks ahead to decades of Earth observations",
+      "summary": "NASA’s New Year Earth Observatory feature marks the approaching 25th anniversary of Aqua, the flagship satellite launched in May 2002. Aqua remains operational, and its gradually changing afternoon orbit has created opportunities for additional observations. NASA also highlights the long record of satellite ocean measurements that helps scientists compare El Niño events over three decades.",
+      "source": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
     },
     {
       "category": "f1",
-      "headline": "Williams plans fiftieth-anniversary launch",
-      "summary": "Off-season diary: Williams has confirmed its FW50 livery unveiling for 8 February in London, exactly 50 years after the team was founded. Alex Albon, Carlos Sainz and James Vowles are due to appear. The announcement precedes February’s pre-season testing in Bahrain, as Williams looks to improve on ninth place in the 2026 constructors’ championship.",
-      "source": "Formula 1",
-      "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK"
+      "headline": "Hamilton calls for evolution of Ferrari’s 2027 car",
+      "summary": "Off-season update, reported 30 December: Lewis Hamilton wants Ferrari’s SF-27 to build on the handling qualities of its 2026 car rather than start afresh. The seven-time champion has identified its power deficit against rivals as a significant concern. Ferrari's next car is due to be unveiled on 17 February, ahead of its full season launch in Milan the following day.",
+      "source": "PlanetF1",
+      "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-sf-27-f1-2027-season-evolution"
     }
   ]
 }
